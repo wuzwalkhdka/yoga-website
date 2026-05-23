@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yoga Essentials | Yoga Studio</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.equipment-section {
+    padding: 60px 20px;
+    background: #f6f9f8;
+    text-align: center;
+}
+
+.equipment-section h2 {
+    font-size: 40px;
+    color: #3e6f61;
+    margin-bottom: 15px;
+}
+
+.equipment-section > p {
+    color: #666;
+    margin-bottom: 50px;
+    font-size: 16px;
+}
+
+.equipment-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.equipment-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.equipment-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.equipment-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.equipment-card-body {
+    padding: 20px;
+}
+
+.equipment-card-body h3 {
+    font-size: 20px;
+    color: #db6803;
+    margin-bottom: 8px;
+}
+
+.equipment-card-body p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.equipment-tip {
+    display: inline-block;
+    margin-top: 10px;
+    background: #eef7f1;
+    color: #3e6f61;
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 12px;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>Yoga Studio 🧘‍♀️</h1>
+    <p>Find balance, peace, and wellness through yoga.</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="register_member.php">Join Now</a>
+        <a href="register_trainer.php">Become Instructor</a>
+        <a href="membership_plans.html">Plans</a>
+        <a href="contact.php">Contact</a>
+        <a href="login.php">Login</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-container">
+        <div class="hero-content">
+            <h2>Yoga Essentials &amp; Props 🧘‍♀️</h2>
+            <p>Discover simple tools that support your yoga practice, improve flexibility, and enhance comfort.</p>
+        </div>
+    </div>
+</section>
+
+<!-- EQUIPMENT GALLERY -->
+<section class="equipment-section">
+    <h2>Yoga Props &amp; Tools 🌿</h2>
+    <p>The right equipment can transform your practice. Here are the essentials every yogi needs.</p>
+
+    <div class="equipment-grid">
+
+        <div class="equipment-card">
+            <img src="images/essentials.jpg" alt="Yoga Mat">
+            <div class="equipment-card-body">
+                <h3>Yoga Mat</h3>
+                <p>The foundation of every practice. A quality non-slip mat provides comfort and stability for all poses.</p>
+                <span class="equipment-tip">Essential for All Levels</span>
+            </div>
+        </div>
+
+        <div class="equipment-card">
+            <img src="images/group.jpg" alt="Yoga Blocks">
+            <div class="equipment-card-body">
+                <h3>Yoga Blocks</h3>
+                <p>Bring the floor closer to you! Blocks support balance, alignment, and help beginners reach challenging poses.</p>
+                <span class="equipment-tip">Great for Beginners</span>
+            </div>
+        </div>
+
+        <div class="equipment-card">
+            <img src="images/private.jpg" alt="Yoga Strap">
+            <div class="equipment-card-body">
+                <h3>Yoga Strap</h3>
+                <p>Extend your reach and deepen your stretches safely. Perfect for improving flexibility over time.</p>
+                <span class="equipment-tip">Improves Flexibility</span>
+            </div>
+        </div>
+
+        <div class="equipment-card">
+            <img src="images/yoga-about.jpg" alt="Meditation Cushion">
+            <div class="equipment-card-body">
+                <h3>Meditation Cushion</h3>
+                <p>Sit comfortably for longer meditation sessions. Supports proper posture and reduces strain on your back.</p>
+                <span class="equipment-tip">Comfort &amp; Posture</span>
+            </div>
+        </div>
+
+        <div class="equipment-card">
+            <img src="images/hero.jpg" alt="Yoga Bolster">
+            <div class="equipment-card-body">
+                <h3>Yoga Bolster</h3>
+                <p>A firm pillow-like prop used in restorative yoga to support the body in relaxing, passive poses.</p>
+                <span class="equipment-tip">Restorative Yoga</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+    <h2>Ready to Start Your Practice? 🌿</h2>
+    <p>Join our studio and get guidance from expert instructors on the right equipment for your level.</p>
+    <a href="register_member.php" class="btn">Join Now</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Yoga Studio. All rights reserved.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

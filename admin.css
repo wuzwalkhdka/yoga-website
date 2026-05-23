@@ -1,0 +1,184 @@
+/* ===============================
+   Yoga Admin Dashboard Styles
+================================= */
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: #eef7f1;
+}
+
+/* Header & Footer */
+header, footer {
+    background: linear-gradient(135deg, #2e7d32, #1b5e20);
+    color: #fff;
+    padding: 16px;
+}
+
+header h1 {
+    margin: 0 0 6px;
+    font-size: 22px;
+}
+
+header nav a {
+    color: #c8e6c9;
+    text-decoration: none;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #ffffff;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+/* Sections Layout */
+.sections {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+@media (max-width: 1000px) {
+    .sections {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Cards */
+.card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    margin-bottom: 16px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+h2 {
+    margin-top: 0;
+    color: #2e7d32;
+}
+
+/* Text */
+.meta {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+.empty {
+    color: #888;
+    font-style: italic;
+}
+
+/* Grid */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.label {
+    color: #777;
+}
+
+.value {
+    font-weight: 600;
+}
+
+/* Stats */
+.stat {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 8px 14px;
+    background: linear-gradient(135deg, #66bb6a, #43a047);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 2px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.btn-danger {
+    background: #e53935;
+}
+
+/* Messages */
+.success {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+.error {
+    color: #e53935;
+    font-weight: bold;
+}
+
+/* Forms */
+form {
+    margin-bottom: 16px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #66bb6a;
+    box-shadow: 0 0 5px rgba(102,187,106,0.4);
+    outline: none;
+}
+
+textarea {
+    height: 80px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+}
